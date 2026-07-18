@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "https://scalable-rest-api-assignment.onrender.com",
+  baseURL: "https://scalable-rest-api-assignment.onrender.com/api",
 });
 
 // Automatically attach JWT token
