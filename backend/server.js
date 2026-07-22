@@ -27,6 +27,15 @@ app.use(
   swaggerUi.setup(swaggerSpec)
 );
 
+app.get("/health", (req, res) => {
+  res.status(200).json({
+    status: "UP",
+    service: "Employee Management System API",
+    timestamp: new Date().toISOString(),
+    uptime: process.uptime(),
+  });
+});
+
 app.get("/", (req, res) => {
   res.send(" Employee Management API Running");
 });
